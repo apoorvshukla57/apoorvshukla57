@@ -37,6 +37,6 @@ I believe good analytics requires more than dashboards or code. It starts with u
 
 ### Let's Connect
 
-Open to international freelance projects, analytics consulting engagements and collaborations.
+Open to freelance projects, analytics consulting engagements and collaborations.
 
 [LinkedIn](https://www.linkedin.com/in/apoorvshukla-data/)
