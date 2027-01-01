@@ -1,42 +1,68 @@
 # Hi, I'm Apoorv Shukla 👋
 
-### Business Analytics | Analytics Engineering | Business Intelligence
+## Helping Businesses Understand Their Data and Make Better Decisions
 
-I build end-to-end analytical solutions that connect business requirements with reliable data engineering, meaningful analysis and actionable insights.
+I work with e-commerce and consumer brands to help them understand their customers, improve sales, identify business opportunities and plan for the future.
 
-My focus is on transforming raw and fragmented data into structured, validated and decision-ready information that helps businesses understand performance, customers and operations.
+Businesses collect a lot of information every day. I help make that information easier to understand and more useful for making business decisions.
 
-### What I Work On
+## How I Can Help
 
-- **Business & Revenue Analytics** — Sales performance, revenue drivers and business growth analysis.
-- **E-commerce & Customer Analytics** — Customer behaviour, retention, purchasing patterns and customer value.
-- **Analytics Engineering** — Data pipelines, transformations, analytical data models and reproducible workflows.
-- **Data Quality & Validation** — Data profiling, integrity checks, reconciliation and reliable reporting.
-- **Business Intelligence** — Interactive dashboards, KPI development and performance reporting.
+- **Understand Customers** — Find out what customers buy, what brings them back and who may stop buying.
+- **Understand Sales** — See which products and business areas are performing well and where improvements may be possible.
+- **Plan Future Sales** — Use past sales to estimate future demand and help businesses plan ahead.
+- **Improve Business Reporting** — Turn business information into clear reports that help owners understand performance.
+- **Improve Data Reliability** — Check business data so that decisions are based on accurate and consistent information.
 
-### Technical Stack
+## My Projects
 
-**Languages & Analysis:** Python, SQL, Pandas, NumPy
+I've completed seven end-to-end projects using real-world business datasets.
 
-**Databases & Data Engineering:** PostgreSQL, DuckDB, Parquet
+### 1. Retail Sales Performance Analysis
+Understand sales performance, product results, customer activity and the factors behind revenue changes.
 
-**Business Intelligence:** Power BI, DAX, Excel
+[View Project](https://github.com/apoorvshukla57/retail-sales-performance-analysis)
 
-**Development & Quality:** Git, GitHub, pytest, Data Validation, Reproducible Workflows
+### 2. E-commerce Business Performance
+Explore sales, customers, products, sellers and delivery performance to understand how an online business is doing.
 
-### Selected Projects
+[View Project](https://github.com/apoorvshukla57/is-this-business-actually-growing-ecommerce-performance-customer-behaviour-analysis)
 
-- [Retail Sales Performance & Business Driver Analysis](https://github.com/apoorvshukla57/retail-sales-performance-analysis)
-- [E-commerce Business Performance & Customer Behaviour Analysis](https://github.com/apoorvshukla57/is-this-business-actually-growing-ecommerce-performance-customer-behaviour-analysis)
-- [E-commerce Customer Retention Analysis](https://github.com/apoorvshukla57/ecommerce-customer-retention-analysis)
-- [Supply Chain Data Quality Investigation](https://github.com/apoorvshukla57/scms-supply-chain-data-quality-investigation)
+### 3. E-commerce Customer Retention Analysis
+Understand customer buying habits, repeat purchases and which customers may need more attention.
 
-### My Approach
+[View Project](https://github.com/apoorvshukla57/ecommerce-customer-retention-analysis)
 
-I believe good analytics requires more than dashboards or code. It starts with understanding the business problem, building reliable data foundations, validating analytical results and communicating findings in a way that supports better decisions.
+### 4. Supply Chain Data Quality Investigation
+Investigate shipment and pricing information to find data problems and improve confidence in business reporting.
 
-### Let's Connect
+[View Project](https://github.com/apoorvshukla57/scms-supply-chain-data-quality-investigation)
 
-Open to freelance projects, analytics consulting engagements and collaborations.
+### 5. Customer Intelligence & Business Growth
+Understand customer purchasing behaviour and identify opportunities to increase repeat purchases and customer value.
 
-[LinkedIn](https://www.linkedin.com/in/apoorvshukla-data/)
+[View Project](https://github.com/apoorvshukla57/project-05-customer-analytics)
+
+### 6. Business Forecasting & Predictive Analytics
+Use past sales to estimate future product demand and help businesses plan purchasing and inventory.
+
+[View Project](https://github.com/apoorvshukla57/business-forecasting-predictive-analytics)
+
+### 7. Customer Retention Intelligence
+Identify customers who may stop buying and understand where businesses should focus their retention efforts.
+
+[View Project](https://github.com/apoorvshukla57/customer-churn-prediction-retention-intelligence)
+
+## Tools I Use
+
+Python · SQL · Power BI · PostgreSQL · DuckDB · pandas · NumPy · scikit-learn
+
+I use these tools to analyse business information, build reliable solutions and turn findings into useful recommendations.
+
+## Let's Connect
+
+I'm interested in working with international e-commerce brands, consumer businesses and agencies.
+
+If you want to understand your customers, improve sales reporting or make better use of your business data, let's connect.
+
+**LinkedIn:** [Connect with me](https://www.linkedin.com/in/apoorvshukla-data)
