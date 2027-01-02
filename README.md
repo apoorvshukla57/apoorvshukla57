@@ -1,68 +1,60 @@
-# Hi, I'm Apoorv Shukla 👋
+# Apoorv Shukla
 
-## Helping Businesses Understand Their Data and Make Better Decisions
+## Turning business data into useful decisions
 
-I work with e-commerce and consumer brands to help them understand their customers, improve sales, identify business opportunities and plan for the future.
+I work across business analytics, data engineering, analytics engineering, and predictive modelling. My projects take business data through preparation, validation, analysis, and reporting so that the results can support clearer decisions. The work ranges from retail performance and customer behaviour to data quality, forecasting, and churn analysis.
 
-Businesses collect a lot of information every day. I help make that information easier to understand and more useful for making business decisions.
+## Capabilities
 
-## How I Can Help
+- **Business analytics and business intelligence** - Analyse sales, customers, products, delivery, and seller performance; communicate findings through dashboards and decision-focused reports.
+- **Data engineering and analytics engineering** - Prepare and transform source data into reusable analytical datasets, pipelines, and warehouse views, with documented rules and reconciliation.
+- **Predictive modelling and forecasting** - Evaluate demand forecasts and customer-risk rankings with time-aware validation; describe results as historical model performance, not guaranteed business outcomes.
+- **Data quality and validation** - Profile data, investigate missing or inconsistent values, reconcile outputs, and distinguish observed anomalies from confirmed business errors.
+- **End-to-end data solutions** - Connect data preparation, SQL and Python analysis, model evaluation, and reporting in reproducible project workflows. These are portfolio implementations, not claims of live production deployment.
 
-- **Understand Customers** — Find out what customers buy, what brings them back and who may stop buying.
-- **Understand Sales** — See which products and business areas are performing well and where improvements may be possible.
-- **Plan Future Sales** — Use past sales to estimate future demand and help businesses plan ahead.
-- **Improve Business Reporting** — Turn business information into clear reports that help owners understand performance.
-- **Improve Data Reliability** — Check business data so that decisions are based on accurate and consistent information.
-
-## My Projects
-
-I've completed seven end-to-end projects using real-world business datasets.
+## Selected projects
 
 ### 1. Retail Sales Performance Analysis
-Understand sales performance, product results, customer activity and the factors behind revenue changes.
+Builds a modular workflow for retail transaction preparation, DuckDB warehousing, independent analytical audits, and Power BI data delivery.
 
-[View Project](https://github.com/apoorvshukla57/retail-sales-performance-analysis)
+[View project](https://github.com/apoorvshukla57/retail-sales-performance-analysis)
 
-### 2. E-commerce Business Performance
-Explore sales, customers, products, sellers and delivery performance to understand how an online business is doing.
+### 2. Olist E-commerce Analysis
+Uses SQL, Python, and Power BI to examine marketplace sales, category changes, customer behaviour, delivery experience, and seller performance. The project README distinguishes the corrected 72-category SQL and notebook analysis from its earlier dashboard PDF snapshot.
 
-[View Project](https://github.com/apoorvshukla57/is-this-business-actually-growing-ecommerce-performance-customer-behaviour-analysis)
+[View project](https://github.com/apoorvshukla57/is-this-business-actually-growing-ecommerce-performance-customer-behaviour-analysis)
 
-### 3. E-commerce Customer Retention Analysis
-Understand customer buying habits, repeat purchases and which customers may need more attention.
+### 3. Customer Retention, RFM, and Revenue Concentration Analysis
+Combines cohort and customer-value analysis to study repeat purchasing, inactivity, long-gap returns, and historical revenue concentration, with explicit limits on interpreting churn and recoverable revenue.
 
-[View Project](https://github.com/apoorvshukla57/ecommerce-customer-retention-analysis)
+[View project](https://github.com/apoorvshukla57/ecommerce-customer-retention-analysis)
 
-### 4. Supply Chain Data Quality Investigation
-Investigate shipment and pricing information to find data problems and improve confidence in business reporting.
+### 4. Supply Chain Shipment Data Quality Investigation
+Investigates eight shipment-data quality areas using SQL, Python, and reconciled evidence, while separating measurable patterns from unresolved business interpretations.
 
-[View Project](https://github.com/apoorvshukla57/scms-supply-chain-data-quality-investigation)
+[View project](https://github.com/apoorvshukla57/scms-supply-chain-data-quality-investigation)
 
-### 5. Customer Intelligence & Business Growth
-Understand customer purchasing behaviour and identify opportunities to increase repeat purchases and customer value.
+### 5. Customer Intelligence and Business Growth Strategy
+Builds a validated, rule-based customer opportunity workflow with prioritisation, prospective experiment designs, and measurement decision rules; no campaign or causal impact is claimed.
 
-[View Project](https://github.com/apoorvshukla57/project-05-customer-analytics)
+[View project](https://github.com/apoorvshukla57/project-05-customer-analytics)
 
-### 6. Business Forecasting & Predictive Analytics
-Use past sales to estimate future product demand and help businesses plan purchasing and inventory.
+### 6. Business Forecasting and Predictive Analytics
+Evaluates 14-day product-family demand forecasts using chronological validation and an independent holdout. The C1 model's reported holdout family-day WAPE is 8.31%.
 
-[View Project](https://github.com/apoorvshukla57/business-forecasting-predictive-analytics)
+[View project](https://github.com/apoorvshukla57/business-forecasting-predictive-analytics)
 
-### 7. Customer Retention Intelligence
-Identify customers who may stop buying and understand where businesses should focus their retention efforts.
+### 7. Customer Churn Prediction & Retention Intelligence
+Tests a logistic-regression customer-risk ranking with a time-separated holdout and evaluates how rankings could support retention prioritisation. Scores are not calibrated probabilities, and no live campaign is claimed.
 
-[View Project](https://github.com/apoorvshukla57/customer-churn-prediction-retention-intelligence)
+[View project](https://github.com/apoorvshukla57/customer-churn-prediction-retention-intelligence)
 
-## Tools I Use
+## Tools
 
-Python · SQL · Power BI · PostgreSQL · DuckDB · pandas · NumPy · scikit-learn
+- **Data preparation and modelling:** Python, pandas, NumPy, scikit-learn, pyarrow
+- **Querying and analytical storage:** SQL, PostgreSQL, DuckDB
+- **Reporting and analysis:** Power BI, Jupyter Notebook
 
-I use these tools to analyse business information, build reliable solutions and turn findings into useful recommendations.
+## Contact
 
-## Let's Connect
-
-I'm interested in working with international e-commerce brands, consumer businesses and agencies.
-
-If you want to understand your customers, improve sales reporting or make better use of your business data, let's connect.
-
-**LinkedIn:** [Connect with me](https://www.linkedin.com/in/apoorvshukla-data)
+For questions about the projects or potential collaboration, connect with me on [LinkedIn](https://www.linkedin.com/in/apoorvshukla-data).
